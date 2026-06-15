@@ -17,8 +17,8 @@ github.com/pmezard/go-difflib v1.0.0 h1:4DBwDE0NGyQoBHbLQYPwSUPoCMWR5BEzIk/f1lZb
 github.com/pmezard/go-difflib v1.0.0/go.mod h1:iKH77koFhYxTK1pcRnkKkqfTogsbg7gZNVY4sRDYZ/4=
 github.com/stretchr/testify v1.11.1 h1:7s2iGBzp5EwR7/aIZr8ao5+dra3wiQyKjjFuvgVKu7U=
 github.com/stretchr/testify v1.11.1/go.mod h1:wZwfW3scLgRK+23gO65QZefKpKQRnfz6sD981Nm4B6U=
-github.com/struct0x/envconfig v1.3.0 h1:7utpDbUVd6WNIdPw9GiO+PMMYL0UGoc35ZiTw4UrdPw=
-github.com/struct0x/envconfig v1.3.0/go.mod h1:1f390j2SSRxJkGXlALEvuzzoI5qVizIDx6M38IwjIsg=
+github.com/struct0x/envconfig v1.4.2 h1:lg5pJJULZ604Ya/vTvoh09v604EkUxY4dd7+RkVl7/o=
+github.com/struct0x/envconfig v1.4.2/go.mod h1:63Onha8rex2mSu26Sd/GT/efZNWCq8szhFx4T0M7Wno=
 github.com/struct0x/exitplan v1.1.0 h1:kAi8FBUKrmg7fkTiuLn5Py2bxU+5mbqqWGLv+eSmvDE=
 github.com/struct0x/exitplan v1.1.0/go.mod h1:QB+vcln4bciJ+EvISVAzp5h02knokPcr8ZkeuRbHzbQ=
 go.opentelemetry.io/auto/sdk v1.2.1 h1:jXsnJ4Lmnqd11kwkBV2LgLoFMZKizbCi5fNZ/ipaZ64=
