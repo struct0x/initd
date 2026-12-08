@@ -20,8 +20,21 @@ func WithAddr(addr string) Option {
 	return func(c *opsConfig) { c.addr = addr }
 }
 
+// WithExtraHandler allows attaching additional handlers to the ops server
+// can be used multiple times.
+func WithExtraHandler(pattern string, h http.Handler) Option {
+	return func(config *opsConfig) {
+		if config.hs == nil {
+			config.hs = map[string]http.Handler{}
+		}
+
+		config.hs[pattern] = h
+	}
+}
+
 type opsConfig struct {
 	addr string
+	hs   map[string]http.Handler
 }
 
 // Setup returns an [initd.Exec]-compatible callback that starts an
@@ -58,6 +71,10 @@ func Setup(app *initd.App, opts ...Option) func(*initd.Scope) error {
 		mux.HandleFunc("/debug/pprof/profile", pprof.Profile)
 		mux.HandleFunc("/debug/pprof/symbol", pprof.Symbol)
 		mux.HandleFunc("/debug/pprof/trace", pprof.Trace)
+
+		for pattern, handler := range cfg.hs {
+			mux.Handle(pattern, handler)
+		}
 
 		srv := &http.Server{
 			Addr:              cfg.addr,
