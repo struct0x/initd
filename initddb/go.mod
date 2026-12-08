@@ -2,7 +2,7 @@ module github.com/struct0x/initd/initddb
 
 go 1.26
 
-require github.com/struct0x/initd v0.9.0
+require github.com/struct0x/initd v0.10.0
 
 require (
 	github.com/struct0x/envconfig v1.4.3 // indirect
